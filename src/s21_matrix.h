@@ -1,5 +1,5 @@
-#if !defined(MATRIX_H)
-#define MATRIX_H
+#ifndef S21_MATRIX_H
+#define S21_MATRIX_H
 
 #define CALC_SUCCESS 0
 #define CALC_INCORRECT_MATRIX 1
@@ -26,4 +26,4 @@ int s21_calc_complements(matrix_t* A, matrix_t* result);
 int s21_determinant(matrix_t* A, double* result);
 int s21_inverse_matrix(matrix_t* A, matrix_t* result);
 
-#endif  // MATRIX_H
+#endif  // S21_MATRIX_H
