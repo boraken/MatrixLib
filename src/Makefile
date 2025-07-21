@@ -16,7 +16,7 @@ ifeq ($(UNAME_S), Linux)
 	LEAKS_TEST := ./test.out
 endif
 
-.PHONY: all test gcov_report clean s21_matrix.o s21_matrix.a test.c test.out test_fsanitize.out test_fsanitize test_gcov.out gcov_report
+.PHONY: all test test_fsanitize test_memory gcov_report clean
 
 all: clean s21_matrix.a
 
